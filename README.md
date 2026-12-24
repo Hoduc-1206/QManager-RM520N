@@ -1,5 +1,11 @@
 # QManager
 
+<p align="center">
+  <strong>English</strong> •
+  <a href="README.vi.md">🇻🇳 Tiếng Việt (README.vi.md)</a> •
+  <a href="docs/HUONG_DAN_SU_DUNG.md">📖 Hướng dẫn sử dụng chi tiết (Tiếng Việt)</a>
+</p>
+
 > [!IMPORTANT]
 > **Development has moved.** QManager for the RM520N-GL is now developed in the QManager
 > monorepo, together with the other QManager editions. This repository stays the public home

@@ -12,6 +12,7 @@ QManager is a modern web-based GUI that runs **on the Quectel RM520N-GL modem it
 
 | Document | Description |
 |----------|-------------|
+| [Hướng dẫn sử dụng (Tiếng Việt)](HUONG_DAN_SU_DUNG.md) | Cẩm nang cài đặt, thiết lập, sử dụng đầy đủ tính năng và xử lý sự cố bằng tiếng Việt |
 | [Architecture](ARCHITECTURE.md) | System architecture, data flow, polling tiers, state management |
 | [Frontend Guide](FRONTEND.md) | React components, hooks, pages, routing, and UI patterns |
 | [Backend Guide](BACKEND.md) | CGI shell scripts, poller/daemons, systemd services, shared libraries |
